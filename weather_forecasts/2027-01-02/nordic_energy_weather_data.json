@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "timestamp": "2027-01-02T12:48:41.189068",
+    "total_locations": 48,
+    "countries": [
+      "Sweden",
+      "Norway",
+      "Finland",
+      "Denmark"
+    ]
+  },
+  "forecasts": {
+    "Sweden": {
+      "locations": [],
+      "by_type": {}
+    },
+    "Norway": {
+      "locations": [],
+      "by_type": {}
+    },
+    "Finland": {
+      "locations": [],
+      "by_type": {}
+    },
+    "Denmark": {
+      "locations": [],
+      "by_type": {}
+    }
+  }
+}
